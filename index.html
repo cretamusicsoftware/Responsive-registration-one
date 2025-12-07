@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Defines character encoding -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Ensures responsive layout on all devices -->
+
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <!-- Ensures compatibility with older versions of Internet Explorer -->
+
+    <title>Registration Form in HTML CSS</title>
+    <!-- Page title -->
+
+    <!-- Custom CSS File -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Main container for the registration form -->
+    <section class="container">
+      <!-- Form heading -->
+      <header>Registration Form</header>
+
+      <!-- Registration form (no backend submission configured) -->
+      <form action="#" class="form">
+        <!-- Full name input -->
+        <div class="input-box">
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter full name" required />
+        </div>
+
+        <!-- Email address input -->
+        <div class="input-box">
+          <label>Email Address</label>
+          <input type="text" placeholder="Enter email address" required />
+        </div>
+
+        <!-- Grouped inputs for phone number and birth date -->
+        <div class="column">
+          <div class="input-box">
+            <label>Phone Number</label>
+            <input type="number" placeholder="Enter phone number" required />
+          </div>
+          <div class="input-box">
+            <label>Birth Date</label>
+            <input type="date" placeholder="Enter birth date" required />
+          </div>
+        </div>
+
+        <!-- Gender selection section -->
+        <div class="gender-box">
+          <h3>Gender</h3>
+          <div class="gender-option">
+            <!-- Male option -->
+            <div class="gender">
+              <input type="radio" id="check-male" name="gender" checked />
+              <label for="check-male">male</label>
+            </div>
+
+            <!-- Female option -->
+            <div class="gender">
+              <input type="radio" id="check-female" name="gender" />
+              <label for="check-female">Female</label>
+            </div>
+
+            <!-- Prefer not to say option -->
+            <div class="gender">
+              <input type="radio" id="check-other" name="gender" />
+              <label for="check-other">prefer not to say</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Address input section -->
+        <div class="input-box address">
+          <label>Address</label>
+
+          <!-- Street address lines -->
+          <input type="text" placeholder="Enter street address" required />
+          <input
+            type="text"
+            placeholder="Enter street address line 2"
+            required
+          />
+
+          <!-- Country and city inputs -->
+          <div class="column">
+            <div class="select-box">
+              <select>
+                <option hidden>Country</option>
+                <option>America</option>
+                <option>Japan</option>
+                <option>India</option>
+                <option>Nepal</option>
+              </select>
+            </div>
+            <input type="text" placeholder="Enter your city" required />
+          </div>
+
+          <!-- Region and postal code inputs -->
+          <div class="column">
+            <input type="text" placeholder="Enter your region" required />
+            <input type="number" placeholder="Enter postal code" required />
+          </div>
+        </div>
+
+        <!-- Submit button -->
+        <button>Submit</button>
+      </form>
+    </section>
+  </body>
+</html>
